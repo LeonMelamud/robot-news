@@ -28,6 +28,13 @@ export class RobotNewsError extends Error {
   }
 }
 
+/** Drop trailing slashes without a regex (a `/\/+$/` replace is polynomial on long input). */
+function trimTrailingSlashes(url) {
+  let end = url.length;
+  while (end > 0 && url[end - 1] === '/') end--;
+  return url.slice(0, end);
+}
+
 function query(params) {
   const search = new URLSearchParams();
   for (const [key, value] of Object.entries(params ?? {})) {
@@ -43,7 +50,7 @@ export class RobotNews {
    * @param {{ baseUrl?: string, fetch?: typeof fetch, userAgent?: string }} [options]
    */
   constructor(options = {}) {
-    this.baseUrl = (options.baseUrl ?? DEFAULT_BASE_URL).replace(/\/+$/, '');
+    this.baseUrl = trimTrailingSlashes(options.baseUrl ?? DEFAULT_BASE_URL);
     this.fetch = options.fetch ?? globalThis.fetch;
     if (typeof this.fetch !== 'function') {
       throw new Error('No fetch available: pass options.fetch or use Node 18+');
