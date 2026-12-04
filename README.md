@@ -56,6 +56,9 @@ Works in Node 18+, Deno, Bun and browsers. Zero dependencies.
   { "mcpServers": { "robot-news": { "type": "streamable-http", "url": "https://robot-new.com/api/mcp/" } } }
   ```
 
+- **Docs MCP server**: `https://robot-new.com/api/mcp/docs/` (`search_docs`, `get_doc` over the API and
+  MCP docs, llms.txt and the guides), listed as `com.robot-new/docs`. Both servers are in `mcp.json`.
+
 - **Agent Plugin**: this repository is an [Agent Plugin](https://agent-plugins.org): `plugin.json`,
   `mcp.json` and the `skills/robot-news` skill.
 - **Rules for coding agents**: [AGENTS.md](AGENTS.md).

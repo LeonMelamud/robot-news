@@ -4,6 +4,10 @@
     "robot-news": {
       "type": "streamable-http",
       "url": "https://robot-new.com/api/mcp/"
+    },
+    "robot-news-docs": {
+      "type": "streamable-http",
+      "url": "https://robot-new.com/api/mcp/docs/"
     }
   }
 }

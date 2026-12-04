@@ -10,7 +10,8 @@ robotics news feed, or with this repository (its SDK, CLI and agent plugin).
 - `cli.js`: the `robot-news` command line (`npx robot-news --help`).
 - `plugin.json`, `mcp.json`, `skills/robot-news/SKILL.md`: an Agent Plugin (agent-plugins.org)
   bundling the Robot News MCP server and a usage skill.
-- `server.json`: the entry `com.robot-new/news` in the official MCP Registry.
+- `server.json` and `docs.server.json`: the entries `com.robot-new/news` (news) and
+  `com.robot-new/docs` (documentation) in the official MCP Registry.
 
 The website itself is not in this repository.
 
