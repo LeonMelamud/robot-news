@@ -3,8 +3,17 @@
   "name": "com.robot-new/news",
   "title": "Robot News",
   "description": "Search a free daily robotics news feed: articles, sources and categories. Read-only, no key.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "websiteUrl": "https://robot-new.com/mcp/",
+  "icons": [
+    {
+      "src": "https://robot-new.com/icons/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/LeonMelamud/robot-news",
     "source": "github"

@@ -38,4 +38,4 @@ The website itself is not in this repository.
   `index.js` (the CLI may use them).
 - Never add secrets, tokens or analytics. The package must stay key-free.
 - Release: bump `version` in `package.json` (and `VERSION` in `index.js`), then `npm publish`.
-  For the MCP Registry entry, bump `version` in `server.json` and run `mcp-publisher publish`.
+  For the MCP Registry entry, bump `version` in `server.json` (or `docs.server.json`) and run `mcp-publisher publish`.
