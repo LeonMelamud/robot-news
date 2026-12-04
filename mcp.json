@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "robot-news": {
+      "type": "streamable-http",
+      "url": "https://robot-new.com/api/mcp/"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "robot-news",
+  "version": "1.0.0",
+  "description": "Official SDK and CLI for Robot News (robot-new.com), a free daily robotics news feed: search articles, sources, categories, tags, jobs and stats. No API key.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "robot-news": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "robot-news",
+    "robotics",
+    "news",
+    "rss",
+    "humanoids",
+    "drones",
+    "sdk",
+    "cli",
+    "api-client",
+    "ai-agents"
+  ],
+  "homepage": "https://robot-new.com/developers/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeonMelamud/robot-news.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LeonMelamud/robot-news/issues"
+  },
+  "author": "Leon Melamud (https://robot-new.com/about/)",
+  "license": "MIT"
+}

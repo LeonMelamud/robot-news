@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "robot-news",
+  "version": "1.0.0",
+  "description": "Robot News for agents: the Robot News MCP server and a skill for searching a free daily robotics news feed (articles, sources, categories, tags). Read-only, no sign-in.",
+  "author": { "name": "Leon Melamud", "url": "https://robot-new.com/about/" },
+  "homepage": "https://robot-new.com/developers/",
+  "repository": "https://github.com/LeonMelamud/robot-news",
+  "license": "MIT",
+  "keywords": ["robotics", "news", "humanoids", "drones", "mcp"]
+}
